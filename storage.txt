@@ -1,0 +1,8 @@
+Caqui
+7
+Tomate
+1
+Banana
+4
+Biscoito
+5
